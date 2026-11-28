@@ -11,12 +11,12 @@ export default function RestaurentCard1({dataset}){
                 className="w-full h-60 object-cover rounded-2xl"
             />
             <h2 className="text-xl font-bold">{dataset.info.name}</h2>
-            <div className="flex  gap-2 p-2 items-center" >
+            <div className="flex  gap-2  items-center" >
             <span className="text-green-400 text-2xl">★</span>
                 <p>{dataset.info.avgRating}</p>
                 <p>{dataset.info.sla.slaString}</p>
             </div>
-            <div className="p-2">{dataset.info.cuisines.join(", ")}</div>
+            <div >{dataset.info.cuisines.join(", ")}</div>
 
         </div>
     )
