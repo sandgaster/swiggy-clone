@@ -3,10 +3,12 @@ export default function RestaurentCard1({dataset}){
 
     return (
         <div className="w-[300px] h-[400px] bg-slate-200 rounded-lg">
+
+            
             <img
-                src={"https://www.swiggy.com/restaurants/delhi/civil-lines/" + imageurl}
+                src={"https://media-assets.swiggy.com/swiggy/image/upload/" + imageurl}
                 alt="image"
-                className="w-full h-[200px] rounded-t-lg"
+                className="w-full h-60 object-cover"
             />
         </div>
     )

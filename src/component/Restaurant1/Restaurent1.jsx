@@ -20,7 +20,10 @@ export default function Restaurent1(){
     console.log(dataset);
 
     return (
-        <div className="w-[80%] container mx-auto mt-20 gap-7">
+        <div className="w-[80%] container mx-auto mt-20 gap-5    ">
+        <h2  className="text-3xl font-bold mt-7 mb-7">Restaurants with online food delivery in Delhi</h2>
+        <div className="w-full flex gap-5 flex-wrap">
+            
             {
                 dataset.map((item) => {
                     return (
@@ -28,6 +31,7 @@ export default function Restaurent1(){
                     )
                 })
             }
+        </div>
         </div>
     )
 }
