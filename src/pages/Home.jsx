@@ -1,8 +1,8 @@
 
-import Header from "./component/header";
-import Foodoption from "./component/Food option/Foodoption";
-import Groceryoption from "./component/Grocery/Groceryoption";
-import DineoutOption from "./component/Dineout Restaurant/Dineoutoption";
+import Header from "../component/header";
+import Foodoption from "../component/Food option/Foodoption";
+import Groceryoption from "../component/Grocery/Groceryoption";
+import DineoutOption from "../component/Dineout Restaurant/Dineoutoption";
 
 
 function Home() {
