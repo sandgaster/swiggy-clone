@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import RestaurentCard1 from "./RestaurnetCard1";
+import Shimmer from "../../shimmer";
 
 export default function Restaurent1(){
     const [dataset , setdataset] = useState([])
@@ -17,7 +18,10 @@ export default function Restaurent1(){
         datafetch();
 
     },[]);
-    console.log(dataset);
+    // shimmer effect 
+     if(dataset.length === 0){
+        return <Shimmer />;
+    }
 
     return (
         <div className="w-[80%] container mx-auto mt-20 gap-5    ">
